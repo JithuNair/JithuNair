@@ -9,7 +9,7 @@
 <hr>
 
 - 🔭 I'm currently building [**Eddy**](https://github.com/JithuNair/eddy-app), an open-source ADHD companion app in Flutter
-- 🎮 I'm currently making a co-op extraction survival game in Godot 4
+- 🎮 I'm currently making a co-op extraction survival game in Unreal Engine/Godot 4
 - 🤖 I'm exploring local LLMs, LoRA fine-tuning and agentic workflows
 - 📊 By day I do data science and marketing-mix modeling at **Blend360**
 - 👯 I'm looking to collaborate on open-source Flutter, AI and game-dev projects
