@@ -1,3 +1,9 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/journey-dark.svg"><img width="100%" alt="Jithu Nair. Former Child. Same curiosity. Bigger playground. LEGO data (2019), QR codes (2021), Media mix (2023), Peak Ascent (2025), Eddy (2026)." src="assets/journey-light.svg"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg"><img width="100%" alt="I build AI systems that make it into production and side projects that make it past bedtime. From enterprise AI and large-scale machine learning to open-source apps and multiplayer games. Applied AI: GenAI, MLOps and agents. Eddy: an open-source ADHD companion in Flutter and Supabase. Game Development: a co-op extraction survival game in Unreal Engine and Blender." src="assets/projects-light.svg"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg"><img width="100%" alt="300M+ records processed. Still counting crayons. Python, Blender, Flutter, Dart, TypeScript, Next.js, Unreal, Supabase and Jupyter." src="assets/tools-light.svg"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg"><img width="100%" alt="Let’s build something." src="assets/footer-light.svg"></picture>
 
-<p align="center"><a href="https://github.com/JithuNair/eddy-app">Explore Eddy</a> &nbsp; · &nbsp; <a href="https://jithunair.github.io">Portfolio</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/jithunair/">LinkedIn</a></p>
+<p align="center"><a href="https://www.linkedin.com/in/jithunair/"><img src="assets/linkedin.svg" width="26" height="26" align="absmiddle" alt=""> Connect on LinkedIn</a> · <a href="https://jithunair.github.io">Portfolio</a></p>
+
+**Jithu J. Nair · AI Engineer**
+
+I build generative AI systems, including retrieval-augmented generation (RAG) pipelines and AI agents. At Blend360, I built an MLOps pipeline on AWS and Snowflake that processed **300M+ records** and cut costs by **70–80%**.
+
+I’m also building [Eddy](https://github.com/JithuNair/eddy-app), an open-source ADHD companion in Flutter.
